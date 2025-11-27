@@ -1,0 +1,166 @@
+[
+{
+"nome":"Botafogo",
+"descricao": "O RJ é estado que foi fundado o Botafogo.",
+"historia": "O Botafogo nasceu em 12 de agosto de 1904 com a fundação do Botafogo Football Club. A equipe atual, o Botafogo de Futebol e Regatas, surgiu em 1942 após a fusão do clube de futebol de 1904 com o Club de Regatas Botafogo, fundado em 1894..",
+"link": "https://www.botafogo.com.br/",
+"escudo": "images/botafogo.png"
+},
+
+{
+   "nome":"Flamengo",
+"descricao": "O RJ é estado que foi fundado o Flamengo.",
+"historia": "O Flamengo foi fundado em 15 de novembro de 1895 como um clube de remo por jovens do Rio de Janeiro apaixonados pelo esporte náutico. Somente em 1911 o futebol foi introduzido no clube, dando início ao time que se tornaria uma das maiores forças do país..",
+"link": "https://www.flamengo.com.br/",
+"escudo": "images/flamengo.png"
+}
+,
+
+{
+  "nome":"Corinthians",
+  "descricao": "O estado de São Paulo é onde foi fundado o Corinthians.",
+  "historia": "O Corinthians nasceu em 1º de setembro de 1910, fundado por um grupo de operários do bairro Bom Retiro, em São Paulo. Inspirados no time inglês Corinthian FC, eles criaram um clube popular, acessível e voltado ao povo trabalhador.",
+  "link": "https://www.corinthians.com.br/",
+  "escudo": "images/corinthians.png"
+},
+
+{
+  "nome":"Palmeiras",
+  "descricao": "O estado de São Paulo é onde foi fundado o Palmeiras.",
+  "historia": "O Palmeiras foi fundado em 26 de agosto de 1914 por imigrantes italianos, inicialmente com o nome de Palestra Italia. Em 1942, durante a Segunda Guerra Mundial, o clube adotou o nome Sociedade Esportiva Palmeiras, mantendo sua essência e tradição.",
+  "link": "https://www.palmeiras.com.br/",
+  "escudo": "images/palmeiras.png"
+},
+
+{
+  "nome":"São Paulo",
+  "descricao": "O estado de São Paulo é onde foi fundado o São Paulo.",
+  "historia": "O São Paulo Futebol Clube nasceu em 25 de janeiro de 1930, resultado da união de membros do Paulistano e da Associação Atlética das Palmeiras. Após dificuldades financeiras, o clube foi reorganizado e refundado em 1935, tornando-se o gigante que conhecemos hoje..",
+  "link": "https://www.saopaulofc.net/",
+  "escudo": "images/sao_paulo.png"
+},
+
+{
+  "nome":"Vasco da Gama",
+  "descricao": "O RJ é estado que foi fundado o Vasco da Gama.",
+  "historia": "O Vasco da Gama foi fundado em 21 de agosto de 1898 como um clube de regatas criado por imigrantes portugueses no Rio de Janeiro. O futebol só foi incorporado em 1915, e o clube ficou marcado pela inclusão de jogadores negros e da classe trabalhadora.",
+  "link": "https://vasco.com.br/",
+  "escudo": "images/vasco.png"
+}
+
+,
+
+{
+  "nome":"Atlético-MG",
+  "descricao": "O estado de Minas Gerais é onde foi fundado o Atlético-MG.",
+  "historia": "O Atlético-MG nasceu em 25 de março de 1908, criado por um grupo de estudantes em Belo Horizonte. O clube foi um dos pioneiros do futebol em Minas Gerais e rapidamente se tornou uma referência esportiva no estado.",
+  "link": "https://www.atletico.com.br/",
+  "escudo": "images/atletico_mg.png"
+},
+
+{
+  "nome":"Cruzeiro",
+  "descricao": "O estado de Minas Gerais é onde foi fundado o Cruzeiro.",
+  "historia": "O Cruzeiro foi fundado em 2 de janeiro de 1921 como Palestra Italia, criado por imigrantes italianos de Belo Horizonte. Em 1942, por causa da Segunda Guerra Mundial, o clube adotou o nome Cruzeiro Esporte Clube, inspirado na constelação Cruzeiro do Sul.",
+  "link": "https://www.cruzeiro.com.br/",
+  "escudo": "images/cruzeiro.png"
+},
+
+{
+  "nome":"Grêmio",
+  "descricao": "O estado do Rio Grande do Sul é onde foi fundado o Grêmio.",
+  "historia": "O Grêmio nasceu em 15 de setembro de 1903, fundado por imigrantes alemães em Porto Alegre. Com forte influência europeia desde o início, o clube se tornou um dos principais representantes do futebol gaúcho.",
+  "link": "https://gremio.net/",
+  "escudo": "images/gremio.png"
+},
+
+{
+  "nome":"Internacional",
+  "descricao": "O estado do Rio Grande do Sul é onde foi fundado o Internacional.",
+  "historia": "O Internacional foi fundado em 4 de abril de 1909 pelos irmãos Poppe, que se mudaram de São Paulo para Porto Alegre e queriam um clube de futebol democrático e aberto a todos, sem distinção de origem ou classe social, o que o diferenciou de outros clubes da época.",
+  "link": "https://www.internacional.com.br/",
+  "escudo": "images/internacional.png"
+}
+
+,
+
+{
+  "nome":"Fluminense",
+  "descricao": "O RJ é estado que foi fundado o Fluminense.",
+  "historia": "O Fluminense foi fundado em 21 de julho de 1902 por Oscar Cox, um jovem filho de um cidadão inglês vice-cônsul da Inglaterra no Equador, que após uma viagem à Suíça, se encantou pelo futebol e decidiu criar um clube dedicado ao esporte no Rio de Janeiro.",
+  "link": "https://www.fluminense.com.br/",
+  "escudo": "images/fluminense.png"
+},
+
+{
+  "nome":"Santos",
+  "descricao": "O estado de São Paulo é onde foi fundado o Santos.",
+  "historia": "O Santos foi fundado em 14 de abril de 1912 por iniciativa de três esportistas da cidade de Santos: Raymundo Marques, Mário Ferraz de Campos e Argemiro de Souza Júnior. A ideia surgiu após assistirem a uma partida de futebol e decidirem criar um clube que representasse a cidade.",
+  "link": "https://www.santosfc.com.br/",
+  "escudo": "images/santos.png"
+},
+
+{
+  "nome":"Bahia",
+  "descricao": "O estado da Bahia é onde foi fundado o Bahia.",
+  "historia": "O Bahia foi fundado em 1º de janeiro de 1931, a partir da união de ex-jogadores da Associação Atlética da Bahia e do Clube Bahiano de Tênis, que haviam encerrado suas atividades no futebol. O objetivo era criar um clube forte que representasse o estado da Bahia.",
+  "link": "https://www.esporteclubebahia.com.br/",
+  "escudo": "images/bahia.png"
+},
+
+{
+  "nome":"Sport",
+  "descricao": "O estado de Pernambuco é onde foi fundado o Sport.",
+  "historia": "O Sport Club do Recife foi fundado em 13 de maio de 1905 por Guilherme de Aquino Fonseca, um jovem pernambucano que retornou da Inglaterra trazendo consigo a paixão pelo futebol. Ele reuniu um grupo de amigos e fundou o clube, que se tornaria um dos maiores do Nordeste.",
+  "link": "https://sportrecife.com.br/",
+  "escudo": "images/sport.png"
+},
+
+{
+  "nome":"Fortaleza",
+  "descricao": "O estado do Ceará é onde foi fundado o Fortaleza.",
+  "historia": "O Fortaleza foi fundado em 18 de outubro de 1918 por Alcides Santos, que se inspirou em sua estadia na França e escolheu as cores do país (azul, branco e vermelho) para o novo clube. O Fortaleza Esporte Clube nasceu com o objetivo de fortalecer o esporte cearense.",
+  "link": "https://fortaleza1918.com.br/",
+  "escudo": "images/fortaleza.png"
+},
+
+{
+  "nome":"Athletico-PR",
+  "descricao": "O estado do Paraná é onde foi fundado o Athletico Paranaense.",
+  "historia": "O Club Athletico Paranaense foi fundado em 26 de março de 1924, a partir da fusão de dois times tradicionais de Curitiba: o International Foot-Ball Club e o América Futebol Clube. A união buscou criar uma nova potência para o futebol do estado.",
+  "link": "https://www.athletico.com.br/",
+  "escudo": "images/athletico_pr.png"
+},
+
+{
+  "nome":"Coritiba",
+  "descricao": "O estado do Paraná é onde foi fundado o Coritiba.",
+  "historia": "O Coritiba Foot Ball Club nasceu em 12 de outubro de 1909, fundado por um grupo de jovens descendentes de alemães que se reuniam para praticar o esporte. É o clube de futebol mais antigo do estado do Paraná.",
+  "link": "https://www.coritiba.com.br/",
+  "escudo": "images/coritiba.png"
+},
+
+{
+  "nome":"Ceará",
+  "descricao": "O estado do Ceará é onde foi fundado o Ceará.",
+  "historia": "O Ceará Sporting Club foi fundado em 2 de junho de 1914, inicialmente com o nome de Rio Branco Football Club. No ano seguinte, o nome foi alterado para o atual, tornando-se um dos clubes mais antigos e tradicionais do Nordeste.",
+  "link": "https://cearasc.com/",
+  "escudo": "images/ceara.png"
+},
+
+{
+  "nome":"Vitória",
+  "descricao": "O estado da Bahia é onde foi fundado o Vitória.",
+  "historia": "O Esporte Clube Vitória foi fundado em 13 de maio de 1899, inicialmente como um clube de críquete chamado Club de Cricket Victoria. O futebol foi introduzido oficialmente em 1902, consolidando o clube como uma das principais forças esportivas da Bahia.",
+  "link": "https://ecvitoria.com.br/",
+  "escudo": "images/vitoria.png"
+},
+
+{
+  "nome":"Goiás",
+  "descricao": "O estado de Goiás é onde foi fundado o Goiás.",
+  "historia": "O Goiás Esporte Clube foi fundado em 6 de abril de 1943 por um grupo de amigos que se reuniu na calçada da casa de Lino Barsi, em Goiânia. O clube cresceu e se tornou o maior campeão do estado e uma força no Centro-Oeste.",
+  "link": "https://www.goiasec.com.br/",
+  "escudo": "images/goias.png"
+}
+]
